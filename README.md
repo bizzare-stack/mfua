@@ -17,5 +17,6 @@
 - [Индивидуальный проект на guthub pages](https://github.com/bizzare-stack/ubileynoe-factory)
 - [Групповой проект на github pages](https://github.com/demoh544/group_project_mibimbo)
 ---
-#### Nginx Docker
+#### Лабараторные работы
 - [Nginx Docker](docker/dockerREADME.md)
+- [LibreDB](/docker/LibreDBreadme.md)
