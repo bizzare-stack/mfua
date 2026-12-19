@@ -20,4 +20,4 @@
 #### Лабараторные работы
 - [Nginx Docker](docker/dockerREADME.md)
 - [LibreDB](/docker/LibreDBreadme.md)
--[Другие Лаб. работы по Docker](/laborkReadMe.md)
+- [Другие Лаб. работы по Docker](/laborkReadMe.md)
