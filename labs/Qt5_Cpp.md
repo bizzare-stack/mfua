@@ -131,3 +131,4 @@ chmod +x run.sh
 ```shell
 docker logs qt-docker-app
 ```
+![](/docker/images/Qt5_Cpp.png)
