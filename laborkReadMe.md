@@ -14,7 +14,14 @@
 - [Лабораторная работа №8 — Wow - консольное псевдографическое приложение на C++ и FTXUI](#лабораторная-работа-8--wow---консольное-псевдографическое-приложение-на-c-и-ftxui)
 - [Лабораторная работа №9 — Оконное приложение на C++ и FLTK](#лабораторная-работа-9--оконное-приложение-на-c-и-fltk)
 - [Лабораторная работа №10 — Приложение на Rust](#лабораторная-работа-10--приложение-на-rust)
-
+- [Лабораторная работа №11 — Приложение на Ruby](#лабораторная-работа-11--приложение-на-ruby)
+- [Лабораторная работа №12 — Приложение на PHP](#лабораторная-работа-12--приложение-на-php)
+- [Лабораторная работа №13 — Node.JS](#лабораторная-работа-13--nodejs)
+- [Лабораторная работа №14 — Приложение на TypeScript](#лабораторная-работа-14--приложение-на-typescript)
+- [Лабораторная работа №15 — Pascal](#лабораторная-работа-15--pascal)
+- [Лабораторная работа №16 — Java](#лабораторная-работа-16--java)
+- [Лабораторная работа №17 — Qt5/C++](#лабораторная-работа-17--qt5c)
+- [Лабораторная работа №18 — Qt6/C++](#лабораторная-работа-18--qt6c)
 ---
 
 ## Лабораторная работа №1 — Привет, Docker! 🐳
@@ -205,3 +212,160 @@
 
 ---
 
+---
+
+## Лабораторная работа №11 — Приложение на Ruby
+
+**Тема:** Контейнеризация консольного приложения на Ruby.
+
+**Папка проекта:** [`ruby-app/`](./ruby-app/)
+
+**Файлы:**
+- [`ruby-app/Dockerfile`](./ruby-app/Dockerfile)
+- [`ruby-app/app.rb`](./ruby-app/app.rb)
+- [`ruby-app/Gemfile`](./ruby-app/Gemfile)
+
+**Краткое описание:** [Описание: базовый образ ruby, копирование скрипта, команда запуска, сборка и запуск.]
+
+
+**Результат:**
+
+![Результат ЛР №11](/docker/images/RubyApp.png)
+
+---
+
+## Лабораторная работа №12 — Приложение на PHP
+
+**Тема:** Контейнеризация приложения на PHP.
+
+**Папка проекта:** [`php-docker/`](/php-docker)
+
+**Файлы:**
+- [`php-docker/Dockerfile`](/php-docker/Dockerfile)
+- [`php-docker/src/index.php`](/php-docker/src/index.php)
+
+**Краткое описание:** [Описание: базовый образ php или php:apache, копирование скрипта, проброс порта, сборка и запуск.]
+
+
+**Результат:**
+
+![Результат ЛР №12](/docker/images/PHPapp.png)
+
+---
+
+## Лабораторная работа №13 — Node.JS
+
+**Тема:** Контейнеризация приложения на Node.js.
+
+**Папка проекта:** [`my-node-app/`](./my-node-app/)
+
+**Файлы:**
+- [`my-node-app/Dockerfile`](./my-node-app/Dockerfile)
+- [`my-node-app/package.json`](./my-node-app/package.json)
+- [`my-node-app/app.js`](./my-node-app/app.js)
+
+**Краткое описание:** [Описание: базовый образ node, установка зависимостей `npm install`, копирование исходников, команда запуска, проброс порта, сборка и запуск.]
+
+
+**Результат:**
+
+![Результат ЛР №13](/docker/images/NodeJsApp.png)
+
+---
+
+## Лабораторная работа №14 — Приложение на TypeScript
+
+**Тема:** Контейнеризация приложения на TypeScript.
+
+**Папка проекта:** [`my-node-app/my-ts-app/`](./my-node-app/my-ts-app/)
+
+**Файлы:**
+- [`my-ts-app/Dockerfile`](./my-node-app/my-ts-app/Dockerfile)
+- [`my-ts-app/package.json`](./my-node-app/my-ts-app/package.json)
+- [`my-ts-app/tsconfig.json`](./my-node-app/my-ts-app/tsconfig.json)
+- [`my-ts-app/src/index.ts`](./my-node-app/my-ts-app/src/index.ts)
+
+**Краткое описание:** [Описание: базовый образ node, установка зависимостей, компиляция TypeScript (`tsc`), запуск скомпилированного JS, сборка и запуск.]
+
+
+**Результат:**
+
+![Результат ЛР №14](/docker/images/typescriptapp.png)
+
+---
+
+## Лабораторная работа №15 — Pascal
+
+**Тема:** Контейнеризация консольного приложения на Pascal.
+
+**Папка проекта:** [`pascal-app/`](/my-node-app/my-ts-app/pascal-app/)
+
+**Файлы:**
+- [`pascal-app/Dockerfile`](/my-node-app/my-ts-app/pascal-app/Dockerfile)
+- [`pascal-app/hello.pas`](/my-node-app/my-ts-app/pascal-app/hello.pas)
+
+
+**Краткое описание:** [Описание: базовый образ с Free Pascal (`fpc`), компиляция `.pas`, запуск бинарника, сборка и запуск.]
+
+
+**Результат:**
+
+![Результат ЛР №15](/docker/images/PascalApp.png)
+
+---
+
+## Лабораторная работа №16 — Java
+
+**Тема:** Контейнеризация приложения на Java.
+
+**Папка проекта:** [`java-app/`](/my-node-app/my-ts-app/pascal-app/my-java-app/)
+
+**Файлы:**
+- [`java-app/Dockerfile`](/my-node-app/my-ts-app/pascal-app/my-java-app/Dockerfile)
+- [`java-app/Main.java`](/my-node-app/my-ts-app/pascal-app/my-java-app/src/main/java/com/example/MyApp.java)
+- [`java-app/pom.xml`](/my-node-app/my-ts-app/pascal-app/my-java-app/pom.xml)
+
+**Краткое описание:** [Описание: базовый образ с JDK для компиляции и JRE для запуска, компиляция `javac`, запуск `java`, сборка и запуск.]
+
+**Результат:**
+
+![Результат ЛР №16](/docker/images/JavaApp.png)
+
+---
+
+## Лабораторная работа №17 — Qt5/C++
+
+**Тема:** Контейнеризация приложения на C++ с использованием Qt5.
+
+**Папка проекта:** [`qt-docker-app/`](./qt-docker-app/)
+
+**Файлы:**
+- [`qt-docker-app/Dockerfile`](./qt-docker-app/Dockerfile)
+- [`qt-docker-app/CMakeLists.txt`](./qt-docker-app/CMakeLists.txt)
+- [`qt-docker-app/main.cpp`](./qt-docker-app/main.cpp)
+
+**Краткое описание:** [Описание: базовый образ ubuntu с `qtbase5-dev`, `cmake`, `build-essential`; сборка через CMake; запуск с пробросом X11-сокета (`-e DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix`) для GUI-приложения.]
+
+
+**Результат:**
+
+![Результат ЛР №17](/docker/images/Qt5_Cpp.png)
+
+---
+
+## Лабораторная работа №18 — Qt6/C++
+
+**Тема:** Контейнеризация приложения на C++ с использованием Qt6.
+
+**Папка проекта:** [`qt6-docker-app/`](./qt6-docker-app/)
+
+**Файлы:**
+- [`qt6-docker-app/Dockerfile`](./qt6-docker-app/Dockerfile)
+- [`qt6-docker-app/CMakeLists.txt`](./qt6-docker-app/CMakeLists.txt)
+- [`qt6-docker-app/main.cpp`](./qt6-docker-app/main.cpp)
+
+**Краткое описание:** [Описание: базовый образ ubuntu с `qt6-base-dev`, `cmake`, `build-essential`; сборка через CMake; запуск с пробросом X11-сокета (`-e DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix`) для GUI-приложения.]
+
+**Результат:**
+
+![Результат ЛР №18](/docker/images/Qt6_Cpp.png)
