@@ -120,7 +120,6 @@ docker exec -it ollama ollama run phi4-mini-custom
 Появится чат диалога с нейросетью, в котором вы зададите вопрос:
 ```text
 What can you do?
-![](/imageDockerLabs/images/aislop.png)
 ```
 или по-русски:
 ```
@@ -134,7 +133,7 @@ What can you do?
 ```shell
 /bye
 ```
-
+![](/imageDockerLabs/images/aislop.png)
 ---
 
 ### Вариант 2. Ollama + Open WebUI
