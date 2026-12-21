@@ -170,7 +170,7 @@ docker exec -it open-webui ollama list
 
 Задайте ей вопрос: "Что ты можешь?"
 
-![](/imageDockerLabs/images/aislop.png)
+![](/imageDockerLabs/images/aislop2.png)
 
 ---
 
