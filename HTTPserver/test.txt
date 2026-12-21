@@ -1,0 +1,2 @@
+Hello from HTTP server
+echo "Hello from HTTP server" > test.txt
